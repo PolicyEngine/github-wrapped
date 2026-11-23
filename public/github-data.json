@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-16T06:24:06.259Z",
+  "fetchedAt": "2026-11-23T06:22:54.877Z",
   "period": {
     "start": "2025-01-01",
     "end": "2025-12-31"
@@ -12,12 +12,12 @@
         "github": "MaxGhenis",
         "name": "Max Ghenis",
         "avatar": "https://avatars.githubusercontent.com/u/6076111?v=4",
-        "estimatedActivity": 625,
+        "estimatedActivity": 621,
         "aliases": [],
         "bio": "Co-founder and CEO of @PolicyEngine"
       },
       "stats": {
-        "commits": 2983,
+        "commits": 3033,
         "prs": 537,
         "prs_merged": 391,
         "reviews": 720,
@@ -9757,12 +9757,12 @@
         "bio": "@PolicyEngine, @UBICenter, @PSLmodels."
       },
       "stats": {
-        "commits": 2252,
+        "commits": 2255,
         "prs": 274,
         "prs_merged": 396,
         "reviews": 192,
         "issues": 507,
-        "repos": 34
+        "repos": 35
       },
       "repoCommits": {
         "policyengine-github-agent": 48,
@@ -9778,6 +9778,7 @@
         "policyengine-us": 27,
         "policyengine-household-api": 2,
         "policyengine-uk": 238,
+        "uk-milburn-review-dashboard": 3,
         "salt-amt-calculator": 29,
         "uk-autumn-budget-dashboard": 3,
         "policyengine-claude": 8,
@@ -9785,7 +9786,7 @@
         "policyengine-core": 19,
         "obbba-household-by-household": 30,
         "structural-reforms-demo": 6,
-        "policyengine-uk-data": 319,
+        "policyengine-uk-data": 316,
         "policyengine.py": 11
       },
       "monthlyPRs": [
@@ -9807,14 +9808,14 @@
         36,
         41,
         41,
-        75,
+        72,
         95,
         218,
         84,
         31,
         27,
-        105,
-        267
+        106,
+        269
       ],
       "prs": [
         {
@@ -36782,7 +36783,7 @@
         "github": "daphnehanse11",
         "name": "Daphne Hansell",
         "avatar": "https://avatars.githubusercontent.com/u/128793799?v=4",
-        "estimatedActivity": 99,
+        "estimatedActivity": 103,
         "aliases": [],
         "bio": null
       },
@@ -48040,12 +48041,12 @@
         "bio": "Full-stack developer. Ethical technologist. International relations professional."
       },
       "stats": {
-        "commits": 2420,
+        "commits": 2432,
         "prs": 256,
         "prs_merged": 237,
         "reviews": 249,
         "issues": 634,
-        "repos": 16
+        "repos": 17
       },
       "repoCommits": {
         "policyengine-api-v2-alpha": 2,
@@ -48053,6 +48054,7 @@
         "policyengine-us": 28,
         "policyengine-household-api": 350,
         "policyengine-uk": 3,
+        "uk-milburn-review-dashboard": 12,
         "salt-amt-calculator": 2,
         "uk-autumn-budget-dashboard": 12,
         "uk-autumn-budget-dashboard-2026": 12,
@@ -48060,7 +48062,7 @@
         "policyengine.py": 27,
         "policyengine-us-data": 26,
         "policyengine-app": 155,
-        "policyengine-api": 352
+        "policyengine-api": 340
       },
       "monthlyPRs": [
         8,
@@ -48077,7 +48079,7 @@
         32
       ],
       "monthlyCommits": [
-        63,
+        51,
         137,
         114,
         87,
@@ -48087,7 +48089,7 @@
         157,
         70,
         15,
-        39,
+        51,
         72
       ],
       "prs": [
@@ -57389,12 +57391,12 @@
         "bio": "Research Associate @PolicyEngine"
       },
       "stats": {
-        "commits": 749,
+        "commits": 799,
         "prs": 158,
         "prs_merged": 118,
         "reviews": 44,
         "issues": 69,
-        "repos": 22
+        "repos": 23
       },
       "repoCommits": {
         "policyengine-uk-event-2025": 17,
@@ -57402,6 +57404,7 @@
         "policyengine-us": 60,
         "policyengine-uk": 237,
         "UK-tax-dashboard": 3,
+        "uk-milburn-review-dashboard": 50,
         "uk-autumn-budget-dashboard": 50,
         "policyengine-claude": 3,
         "uk-autumn-budget-dashboard-2026": 50,
@@ -57440,9 +57443,9 @@
         61,
         47,
         19,
-        51,
-        149,
-        90
+        62,
+        165,
+        113
       ],
       "prs": [
         {
