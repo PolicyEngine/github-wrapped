@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-23T06:22:54.877Z",
+  "fetchedAt": "2026-11-30T06:22:29.006Z",
   "period": {
     "start": "2025-01-01",
     "end": "2025-12-31"
@@ -12,7 +12,7 @@
         "github": "MaxGhenis",
         "name": "Max Ghenis",
         "avatar": "https://avatars.githubusercontent.com/u/6076111?v=4",
-        "estimatedActivity": 621,
+        "estimatedActivity": 625,
         "aliases": [],
         "bio": "Co-founder and CEO of @PolicyEngine"
       },
@@ -6642,6 +6642,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -6718,6 +6719,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -6794,6 +6796,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -6870,6 +6873,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -6946,6 +6950,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7064,6 +7069,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7182,6 +7188,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7258,6 +7265,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7334,6 +7342,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7410,6 +7419,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7498,6 +7508,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7586,6 +7597,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7674,6 +7686,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7762,6 +7775,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7850,6 +7864,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -7938,6 +7953,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8014,6 +8030,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8090,6 +8107,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8208,6 +8226,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8284,6 +8303,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8402,6 +8422,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8478,6 +8499,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8554,6 +8576,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8630,6 +8653,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8706,6 +8730,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8782,6 +8807,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8870,6 +8896,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -8946,6 +8973,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -9034,6 +9062,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -9110,6 +9139,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15193,6 +15223,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15269,6 +15300,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15345,6 +15377,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15421,6 +15454,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15497,6 +15531,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15573,6 +15608,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15649,6 +15685,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15725,6 +15762,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15801,6 +15839,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15877,6 +15916,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -15953,6 +15993,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16029,6 +16070,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16105,6 +16147,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16181,6 +16224,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16257,6 +16301,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16333,6 +16378,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16409,6 +16455,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16485,6 +16532,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16561,6 +16609,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16637,6 +16686,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16713,6 +16763,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16789,6 +16840,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16865,6 +16917,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -16983,6 +17036,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -17059,6 +17113,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -17135,6 +17190,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -17211,6 +17267,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -17287,6 +17344,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -17363,6 +17421,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -17481,6 +17540,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24129,6 +24189,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24205,6 +24266,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24281,6 +24343,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24357,6 +24420,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24433,6 +24497,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24509,6 +24574,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24585,6 +24651,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24661,6 +24728,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24737,6 +24805,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24813,6 +24882,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24889,6 +24959,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -24965,6 +25036,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25041,6 +25113,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25117,6 +25190,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25193,6 +25267,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25281,6 +25356,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25357,6 +25433,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25433,6 +25510,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25551,6 +25629,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25627,6 +25706,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25712,6 +25792,7 @@
             "updated_at": "2024-07-26T14:05:42Z",
             "is_enabled": true
           },
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25788,6 +25869,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25906,6 +25988,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -25982,6 +26065,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -26058,6 +26142,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -26176,6 +26261,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -26264,6 +26350,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -26340,6 +26427,7 @@
           "author_association": "NONE",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -26416,6 +26504,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -26492,6 +26581,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -33855,6 +33945,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -33931,6 +34022,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34007,6 +34099,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34083,6 +34176,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34159,6 +34253,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34277,6 +34372,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34353,6 +34449,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34429,6 +34526,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34505,6 +34603,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34581,6 +34680,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34657,6 +34757,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34733,6 +34834,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34851,6 +34953,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -34927,6 +35030,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35003,6 +35107,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35079,6 +35184,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35155,6 +35261,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35231,6 +35338,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35307,6 +35415,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35383,6 +35492,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35459,6 +35569,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35535,6 +35646,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35611,6 +35723,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35687,6 +35800,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35763,6 +35877,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35839,6 +35954,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35915,6 +36031,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -35991,6 +36108,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -36067,6 +36185,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -36143,6 +36262,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -36783,7 +36903,7 @@
         "github": "daphnehanse11",
         "name": "Daphne Hansell",
         "avatar": "https://avatars.githubusercontent.com/u/128793799?v=4",
-        "estimatedActivity": 103,
+        "estimatedActivity": 99,
         "aliases": [],
         "bio": null
       },
@@ -43980,6 +44100,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44098,6 +44219,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44216,6 +44338,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44334,6 +44457,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44410,6 +44534,7 @@
           "author_association": "NONE",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44528,6 +44653,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44646,6 +44772,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44764,6 +44891,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -44882,6 +45010,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45000,6 +45129,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45118,6 +45248,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45236,6 +45367,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45354,6 +45486,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45472,6 +45605,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45590,6 +45724,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45708,6 +45843,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45838,6 +45974,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -45956,6 +46093,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46074,6 +46212,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46204,6 +46343,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46334,6 +46474,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46452,6 +46593,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46570,6 +46712,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46688,6 +46831,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46806,6 +46950,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -46924,6 +47069,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -47042,6 +47188,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -47160,6 +47307,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -47278,6 +47426,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -47396,6 +47545,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54374,6 +54524,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54450,6 +54601,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54526,6 +54678,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54602,6 +54755,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54678,6 +54832,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54754,6 +54909,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54830,6 +54986,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54906,6 +55063,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -54982,6 +55140,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55058,6 +55217,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55134,6 +55294,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55210,6 +55371,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55286,6 +55448,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55362,6 +55525,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55438,6 +55602,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55514,6 +55679,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55590,6 +55756,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55666,6 +55833,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55742,6 +55910,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55818,6 +55987,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55894,6 +56064,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -55970,6 +56141,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56046,6 +56218,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56122,6 +56295,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56198,6 +56372,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56274,6 +56449,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56392,6 +56568,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56510,6 +56687,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56628,6 +56806,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -56746,6 +56925,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -65438,6 +65618,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -65577,6 +65758,7 @@
             "updated_at": "2024-07-26T14:05:42Z",
             "is_enabled": true
           },
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -65716,6 +65898,7 @@
             "updated_at": "2024-07-26T14:05:42Z",
             "is_enabled": true
           },
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -65834,6 +66017,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -65952,6 +66136,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66070,6 +66255,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66188,6 +66374,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66306,6 +66493,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66424,6 +66612,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66563,6 +66752,7 @@
             "updated_at": "2024-07-26T14:05:42Z",
             "is_enabled": true
           },
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66702,6 +66892,7 @@
             "updated_at": "2024-07-26T14:05:42Z",
             "is_enabled": true
           },
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66820,6 +67011,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -66938,6 +67130,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67056,6 +67249,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67174,6 +67368,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67292,6 +67487,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67443,6 +67639,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67573,6 +67770,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67724,6 +67922,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67842,6 +68041,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -67960,6 +68160,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68078,6 +68279,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68208,6 +68410,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68326,6 +68529,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68444,6 +68648,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68562,6 +68767,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68680,6 +68886,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68810,6 +69017,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -68898,6 +69106,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -69028,6 +69237,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78311,6 +78521,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 1,
@@ -78387,6 +78598,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78463,6 +78675,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78551,6 +78764,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78639,6 +78853,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78727,6 +78942,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78815,6 +79031,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78903,6 +79120,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -78991,6 +79209,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79079,6 +79298,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79167,6 +79387,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79255,6 +79476,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79331,6 +79553,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79407,6 +79630,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79483,6 +79707,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79601,6 +79826,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79677,6 +79903,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79795,6 +80022,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79871,6 +80099,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -79947,6 +80176,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80065,6 +80295,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80141,6 +80372,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80217,6 +80449,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80293,6 +80526,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80369,6 +80603,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80445,6 +80680,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80563,6 +80799,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80651,6 +80888,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80769,6 +81007,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -80887,6 +81126,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -88667,6 +88907,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -88743,6 +88984,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -88819,6 +89061,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -88895,6 +89138,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89013,6 +89257,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89131,6 +89376,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89249,6 +89495,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89367,6 +89614,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89443,6 +89691,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89519,6 +89768,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89637,6 +89887,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89755,6 +90006,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89873,6 +90125,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -89991,6 +90244,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90109,6 +90363,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90227,6 +90482,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90345,6 +90601,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90463,6 +90720,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90539,6 +90797,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90657,6 +90916,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90775,6 +91035,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -90916,6 +91177,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91034,6 +91296,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91152,6 +91415,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91270,6 +91534,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91388,6 +91653,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91464,6 +91730,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91582,6 +91849,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91700,6 +91968,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -91818,6 +92087,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -99653,6 +99923,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -99741,6 +100012,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -99817,6 +100089,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -99893,6 +100166,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100011,6 +100285,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100087,6 +100362,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100205,6 +100481,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100281,6 +100558,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100357,6 +100635,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100433,6 +100712,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100509,6 +100789,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100627,6 +100908,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100703,6 +100985,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100791,6 +101074,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100910,6 +101194,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -100998,6 +101283,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101116,6 +101402,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101193,6 +101480,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101270,6 +101558,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101346,6 +101635,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101464,6 +101754,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101582,6 +101873,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101700,6 +101992,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101818,6 +102111,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -101936,6 +102230,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -102054,6 +102349,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -102172,6 +102468,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -102290,6 +102587,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -102408,6 +102706,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -102484,6 +102783,7 @@
           "author_association": "CONTRIBUTOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -110640,6 +110940,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -110717,6 +111018,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -110835,6 +111137,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -110953,6 +111256,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111071,6 +111375,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111148,6 +111453,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111266,6 +111572,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111343,6 +111650,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111461,6 +111769,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111537,6 +111846,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111613,6 +111923,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111731,6 +112042,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111849,6 +112161,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -111967,6 +112280,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -112086,6 +112400,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -112204,6 +112519,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -112323,6 +112639,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 4,
@@ -112441,6 +112758,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 3,
@@ -112559,6 +112877,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -112677,6 +112996,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -112753,6 +113073,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -112871,6 +113192,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -112947,6 +113269,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -113023,6 +113346,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -113099,6 +113423,7 @@
           "author_association": "NONE",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -113175,6 +113500,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -113293,6 +113619,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -113369,6 +113696,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -113445,6 +113773,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -113521,6 +113850,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
@@ -118718,6 +119048,7 @@
           "author_association": "COLLABORATOR",
           "issue_field_values": [],
           "type": null,
+          "status": null,
           "active_lock_reason": null,
           "sub_issues_summary": {
             "total": 0,
